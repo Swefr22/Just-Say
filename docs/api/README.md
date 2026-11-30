@@ -1,6 +1,6 @@
 # JustSay Backend API Documentation
 
-Welcome to the backend API specification for **JustSay** — a voice-first AI ledger for Indian street vendors and small shopkeepers.
+Welcome to the backend API specification for **JustSay** — A voice-first credit and cash assistant for kirana shopkeepers.
 
 ## Key Financial Rule: Money Representation
 
