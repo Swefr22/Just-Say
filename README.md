@@ -1,6 +1,6 @@
 # JustSay
 
-### A Voice-First Digital Ledger for Small Businesses
+### A voice-first credit and cash assistant for kirana shopkeepers
 
 [![React](https://img.shields.io/badge/Frontend-React-61DAFB?logo=react\&logoColor=white)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Build-Vite-646CFF?logo=vite\&logoColor=white)](https://vite.dev/)
@@ -48,12 +48,6 @@ Without a key, understanding is limited to simple phrases like the ones above an
 
 ---
 
-## Project history
-
-Extends an earlier prototype (2–4 October 2026). Added on 30 November 2026: balance queries, reminders, restock list, typed and browser voice commands, keyless mode and Docker setup.
-
----
-
 ## Local development (without Docker)
 
 ```bash
@@ -67,7 +61,7 @@ Extends an earlier prototype (2–4 October 2026). Added on 30 November 2026: ba
 
 ## Project Overview
 
-**JustSay** is a voice-first digital ledger designed for street vendors, small shopkeepers, and local businesses who regularly manage credit and payment transactions.
+**JustSay** is a voice-first credit and cash assistant for street vendors, small shopkeepers, and local businesses who regularly manage credit and payment transactions.
 
 Instead of stopping to type every transaction, users can simply **speak naturally in Tamil or Tanglish**. JustSay processes the voice input, understands the transaction, extracts the relevant information, and updates the customer's ledger.
 
