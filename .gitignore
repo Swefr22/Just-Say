@@ -9,12 +9,12 @@ node_modules/
 *.db
 *.db-journal
 
-# Uploads
-uploads/
-
 # Logs
 *.log
 npm-debug.log*
+
+# Uploads
+uploads/
 
 # OS artifacts
 .DS_Store
